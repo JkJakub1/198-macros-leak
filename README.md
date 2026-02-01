@@ -1,4 +1,5 @@
 just exe from https://api.198macros.com/download-stager
+(c++ https://api.198macros.com/download)
 
 i just run my python (sas.py) script and get payload.bin and i renamed it to payload.exe
 is not leak of the source. only the file but you need still login 
